@@ -43,7 +43,6 @@ body {
   margin: 0;
   min-height: 100vh;
   background: var(--azul-medio);
-  background-image: url("./asset/img/exclusivos.jpg");
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
@@ -191,7 +190,7 @@ body {
   padding: var(--e-1) var(--e-3);
   border-radius: 999px;
   background: var(--azul-oscuro);
-  color: var(--celeste-claro);
+  color: var(--blanco);
   font-size: .8rem;
 }
 
@@ -204,10 +203,6 @@ body {
   flex-wrap: wrap;
   justify-content: center;
   padding: 10px;
-}
-
-#idea{
-  background-image: url(./css/asset/familia.jpeg);
 }
 
 .ideas {
@@ -323,15 +318,15 @@ body {
   color: var(--celeste-claro);
 }
 
-footer {
-  background-color: var(--azul-oscuro);
-  color: var(--blanco);
+.footer {
+  background-color: var(--negro);
+  color: var(--negro);
   border-width: 20px;
   margin: 0;
   padding: 14px;
 }
 
-footer a {
+.footer a {
   text-decoration: none;
 }
 
@@ -341,7 +336,7 @@ footer a {
   padding-left: 0;
 }
 
-h4 {
+.h4 {
   font-size: x-large;
   color: var(--celeste-claro);
 }
@@ -358,4 +353,14 @@ h4 {
   padding-bottom: 9px;
   display: block;
   text-align: center;
+}
+
+.lista a{
+  text-decoration: none;
+  color: var(--blanco);
+}
+
+.footer-top-col a{
+  text-decoration: none;
+  color: var(--negro);
 }
