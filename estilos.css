@@ -2,8 +2,11 @@
    1 · LA PALETA DEL CURSO
    Se escribe UNA sola vez, acá arriba. Todo lo demás usa var().
    ========================================================= */
-:root {
-  /* Colores de Exclusivos */
+   :root {
+  /* =========================================================
+     COLORES PRINCIPALES DE LA PÁGINA
+     ========================================================= */
+
   --gris: #9A9FA3;
   --azul: #6F8794;
   --azul-oscuro: #26343B;
@@ -14,7 +17,10 @@
   --blanco: #F2F3F3;
   --negro: #17191A;
 
-  /* Variables para mantener el código original */
+  /* Color del footer */
+  --azul-footer: #3F5965;
+
+  /* Variables que conservan los nombres del CSS original */
   --rojo: var(--azul);
   --rojo-900: #172126;
   --rojo-800: #26343B;
@@ -26,10 +32,13 @@
   --rojo-50: #9A9FA3;
   --rojo-25: #F2F3F3;
 
+  /* Colores para textos */
   --texto: #26343B;
   --texto-suave: #526B77;
 
-       /*medida*/
+  /* =========================================================
+     ESCALA DE ESPACIADO
+     ========================================================= */
 
   --e-1: .25rem;
   --e-2: .5rem;
@@ -39,42 +48,64 @@
   --e-6: 3rem;
 }
 
+
+/* =========================================================
+   PÁGINA ENTERA
+   ========================================================= */
+
 body {
   margin: 0;
   min-height: 100vh;
+
   background: var(--azul-medio);
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
+
   font-family: "Poppins", "Segoe UI", Arial, sans-serif;
   color: var(--texto);
 }
 
-.desp { 
-  /* display:flex:  contenedor flexible*/
+
+/* =========================================================
+   CONTENEDOR PRINCIPAL
+   ========================================================= */
+
+.desp {
   display: flex;
   justify-content: center;
   align-items: center;
   height: 100vh;
 }
 
+
+/* =========================================================
+   TARJETA PRINCIPAL
+   ========================================================= */
+
 .tarjeta {
   background: var(--blanco);
   border-top: 8px solid var(--celeste);
   border-radius: 12px;
+
   padding: 2.5rem 2rem;
+
   text-align: center;
   width: 100%;
   max-width: 420px;
+
   box-sizing: border-box;
+
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
 }
+
 
 .tarjeta__logo {
   width: 72px;
   height: 72px;
   object-fit: contain;
 }
+
 
 .tarjeta__curso {
   margin: .75rem 0 0;
@@ -85,12 +116,14 @@ body {
   color: var(--azul-oscuro);
 }
 
+
 .tarjeta__nombre {
   margin: .4rem 0 0;
   font-size: 2.2rem;
   font-weight: 700;
   color: var(--azul-oscuro);
 }
+
 
 .tarjeta__frase {
   margin: 1rem 0 0;
@@ -99,11 +132,13 @@ body {
   color: var(--azul);
 }
 
+
 .tarjeta__autor {
   margin: 1.25rem 0 0;
   font-size: .82rem;
   color: var(--texto-suave);
 }
+
 
 .tarjeta__pregunta {
   margin: 0;
@@ -114,6 +149,7 @@ body {
   color: var(--azul-medio);
 }
 
+
 .tarjeta__respuesta {
   margin: .5rem 0 0;
   font-size: 1.4rem;
@@ -121,31 +157,59 @@ body {
   color: var(--azul-oscuro);
 }
 
+
+/* =========================================================
+   BOTÓN DE LA TARJETA
+   ========================================================= */
+
 .tarjeta__boton {
   display: inline-block;
   margin-top: 2rem;
   padding: .9rem 2rem;
+
   border-radius: 999px;
+
   background: var(--azul-oscuro);
   color: var(--celeste-claro);
+
   font-weight: 700;
   text-decoration: none;
 }
+
 
 .tarjeta__boton:hover {
   background: var(--azul);
   color: var(--blanco);
 }
 
+
+.tarjeta__boton:active {
+  background: var(--azul-medio);
+}
+
+
+.tarjeta__boton:focus-visible {
+  outline: 3px solid var(--celeste);
+  outline-offset: 3px;
+}
+
+
+/* =========================================================
+   FICHA
+   ========================================================= */
+
 .ficha {
   max-width: 520px;
   margin: var(--e-6) auto;
   padding: var(--e-5);
+
   border: 1px solid var(--celeste);
   border-top: 6px solid var(--azul);
+
   border-radius: 12px;
   background: var(--blanco);
 }
+
 
 .ficha__etiqueta {
   margin: 0;
@@ -155,12 +219,14 @@ body {
   color: var(--azul-medio);
 }
 
+
 .ficha__titulo {
   margin: var(--e-2) 0 var(--e-5);
   font-size: 1.6rem;
   line-height: 1.25;
   color: var(--azul-oscuro);
 }
+
 
 .ficha__campo {
   margin: var(--e-4) 0 var(--e-1);
@@ -170,48 +236,80 @@ body {
   color: var(--azul);
 }
 
+
 .ficha__texto {
   margin: 0;
   line-height: 1.65;
   color: var(--texto);
 }
 
+
+/* =========================================================
+   ETIQUETAS
+   ========================================================= */
+
 .ficha__tags,
 .lista {
   margin: var(--e-5) 0 0;
   padding: 0;
+
   display: flex;
   gap: var(--e-2);
+
   list-style: none;
 }
+
 
 .ficha__tags li,
 .lista li {
   padding: var(--e-1) var(--e-3);
   border-radius: 999px;
+
   background: var(--azul-oscuro);
   color: var(--blanco);
+
   font-size: .8rem;
 }
 
+
+/* =========================================================
+   SECCIÓN DE IDEAS
+   ========================================================= */
+
+#idea {
+  background-image: url(./asset/img/ftfamilia.jpeg);
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  border-radius: 10px;
+}
+
+
 .container {
   background-color: var(--azul-oscuro);
+
   max-width: 1000px;
   margin: 0 auto;
+
   display: flex;
   gap: 25px;
+
   flex-wrap: wrap;
+
   justify-content: center;
   padding: 10px;
 }
 
+
 .ideas {
   background-color: var(--blanco);
+
   width: 360px;
   text-align: center;
+
   border: 3px solid var(--celeste);
+
   padding: 30px;
 }
+
 
 .ideas__imagen img {
   width: 200px;
@@ -219,52 +317,69 @@ body {
   padding: 10px;
 }
 
+
 .ideas__titulo {
   font-size: medium;
   color: var(--azul-oscuro);
 }
+
 
 .ideas__parrafo {
   font-size: medium;
   line-height: 1.55;
 }
 
+
 .ideas__enlace {
   display: inline-block;
   margin-top: 2rem;
   padding: .9rem 2rem;
+
   border-radius: 999px;
+
   background: var(--azul-oscuro);
   color: var(--celeste-claro);
+
   font-weight: 700;
   text-decoration: none;
   text-transform: uppercase;
 }
+
 
 .ideas__enlace:hover {
   background: var(--celeste);
   color: var(--azul-oscuro);
 }
 
+
+/* =========================================================
+   TÍTULO PRINCIPAL
+   ========================================================= */
+
 .titulo {
   text-align: center;
+
   font-size: 70px;
   font-weight: 900;
+
   font-family: Georgia, 'Times New Roman', Times, serif;
+
   color: var(--celeste-claro);
 }
 
+
+/* =========================================================
+   ENCABEZADO Y MENÚ
+   ========================================================= */
+
 .container-header {
   background: var(--azul-oscuro);
-  background: linear-gradient(
-    180deg,
-    var(--azul) 15%,
-    var(--azul-oscuro) 100%
-  );
+
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
+
 
 .img-logo {
   width: 150px;
@@ -273,9 +388,11 @@ body {
   border-radius: 30px;
 }
 
+
 .container-header nav {
   padding: 10px;
 }
+
 
 .container-header nav ul {
   list-style: none;
@@ -283,84 +400,126 @@ body {
   gap: 7px;
 }
 
+
 .container-header a {
   text-decoration: none;
   text-transform: uppercase;
+
   color: var(--celeste-claro);
+
   font-weight: 800;
   font-size: 1.2rem;
+
   transition: background-color 0.5s ease;
 }
+
 
 .container-header a:hover {
   background-color: var(--celeste);
   color: var(--azul-oscuro);
+
   padding: 5px;
   border-radius: 8px;
 }
+
+
+ /* =========================================================
+   FOOTER
+   ========================================================= */
 
 .footer-top {
   justify-content: space-between;
   display: flex;
 }
 
+
 .footer-bottom {
   font-family: 'Times New Roman', Times, serif;
+
   font-size: 20px;
   padding: 20px;
+
   border-top: 3px solid var(--celeste);
+
   gap: 20px;
+
   display: flex;
   justify-content: space-between;
 }
 
+
+/* Enlaces de la parte inferior */
 .footer-bottom a {
   color: var(--celeste-claro);
 }
 
+
+/* Fondo general del footer */
 .footer {
-  background-color: var(--negro);
-  color: var(--negro);
-  border-width: 20px;
+  background-color: #3F5965;
+  color: var(--blanco);
+
   margin: 0;
   padding: 14px;
 }
 
+
+/* Enlaces del footer */
 .footer a {
   text-decoration: none;
+  color: var(--celeste-claro);
 }
 
+
+/* Listas de las columnas del footer */
 .footer-top-col ul {
   list-style: none;
   font-size: larger;
   padding-left: 0;
 }
 
+
+/* Títulos del footer */
 .h4 {
   font-size: x-large;
   color: var(--celeste-claro);
 }
 
+
+/* Enlaces del footer */
 .footer-bottom-legal a {
   gap: 5px;
   font-size: 12px;
 }
 
+
+.footer-bottom-legal ul {
+  list-style: none;
+}
+
+
+/* Botones del footer */
 .footer-top-btn {
   background-color: var(--celeste);
   color: var(--azul-oscuro);
+
   padding: 8px;
   padding-bottom: 9px;
+
   display: block;
   text-align: center;
 }
 
-.lista a{
+
+/* Enlaces de la lista */
+.lista a {
   text-decoration: none;
   color: var(--blanco);
 }
 
-.footer-top-col a{
+
+/* Enlaces de las columnas del footer */
+.footer-top-col a {
   text-decoration: none;
-  color: var(--negro);
+  color: var(--celeste-claro);
 }
