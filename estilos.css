@@ -1,12 +1,16 @@
 /* =========================================================
+   VARIABLES
+   ========================================================= */
+
+
+   /* =========================================================
    1 · LA PALETA DEL CURSO
    Se escribe UNA sola vez, acá arriba. Todo lo demás usa var().
    ========================================================= */
-   :root {
-  /* =========================================================
-     COLORES PRINCIPALES DE LA PÁGINA
-     ========================================================= */
 
+/* Variables de colores y medidas */
+/* Variables de colores y medidas */
+:root {
   --gris: #9A9FA3;
   --azul: #6F8794;
   --azul-oscuro: #26343B;
@@ -16,11 +20,8 @@
   --celeste-claro: #DCE7EA;
   --blanco: #F2F3F3;
   --negro: #17191A;
-
-  /* Color del footer */
   --azul-footer: #3F5965;
 
-  /* Variables que conservan los nombres del CSS original */
   --rojo: var(--azul);
   --rojo-900: #172126;
   --rojo-800: #26343B;
@@ -32,13 +33,8 @@
   --rojo-50: #9A9FA3;
   --rojo-25: #F2F3F3;
 
-  /* Colores para textos */
   --texto: #26343B;
   --texto-suave: #526B77;
-
-  /* =========================================================
-     ESCALA DE ESPACIADO
-     ========================================================= */
 
   --e-1: .25rem;
   --e-2: .5rem;
@@ -48,29 +44,19 @@
   --e-6: 3rem;
 }
 
-
-/* =========================================================
-   PÁGINA ENTERA
-   ========================================================= */
-
+/* Página completa */
 body {
   margin: 0;
   min-height: 100vh;
-
   background: var(--azul-medio);
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
-
   font-family: "Poppins", "Segoe UI", Arial, sans-serif;
   color: var(--texto);
 }
 
-
-/* =========================================================
-   CONTENEDOR PRINCIPAL
-   ========================================================= */
-
+/* Centrado con Flexbox */
 .desp {
   display: flex;
   justify-content: center;
@@ -78,35 +64,27 @@ body {
   height: 100vh;
 }
 
-
-/* =========================================================
-   TARJETA PRINCIPAL
-   ========================================================= */
-
+/* Tarjeta principal */
 .tarjeta {
   background: var(--blanco);
   border-top: 8px solid var(--celeste);
   border-radius: 12px;
-
   padding: 2.5rem 2rem;
-
   text-align: center;
   width: 100%;
   max-width: 420px;
-
   box-sizing: border-box;
-
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
 }
 
-
+/* Logo de la tarjeta */
 .tarjeta__logo {
   width: 72px;
   height: 72px;
   object-fit: contain;
 }
 
-
+/* Texto del curso */
 .tarjeta__curso {
   margin: .75rem 0 0;
   font-size: .78rem;
@@ -116,7 +94,7 @@ body {
   color: var(--azul-oscuro);
 }
 
-
+/* Nombre */
 .tarjeta__nombre {
   margin: .4rem 0 0;
   font-size: 2.2rem;
@@ -124,7 +102,7 @@ body {
   color: var(--azul-oscuro);
 }
 
-
+/* Frase */
 .tarjeta__frase {
   margin: 1rem 0 0;
   font-size: 1.25rem;
@@ -132,14 +110,14 @@ body {
   color: var(--azul);
 }
 
-
+/* Autor */
 .tarjeta__autor {
   margin: 1.25rem 0 0;
   font-size: .82rem;
   color: var(--texto-suave);
 }
 
-
+/* Pregunta */
 .tarjeta__pregunta {
   margin: 0;
   font-size: .8rem;
@@ -149,7 +127,7 @@ body {
   color: var(--azul-medio);
 }
 
-
+/* Respuesta */
 .tarjeta__respuesta {
   margin: .5rem 0 0;
   font-size: 1.4rem;
@@ -157,60 +135,47 @@ body {
   color: var(--azul-oscuro);
 }
 
-
-/* =========================================================
-   BOTÓN DE LA TARJETA
-   ========================================================= */
-
+/* Botón */
 .tarjeta__boton {
   display: inline-block;
   margin-top: 2rem;
   padding: .9rem 2rem;
-
   border-radius: 999px;
-
   background: var(--azul-oscuro);
   color: var(--celeste-claro);
-
   font-weight: 700;
   text-decoration: none;
 }
 
-
+/* Cambio al pasar el mouse */
 .tarjeta__boton:hover {
   background: var(--azul);
   color: var(--blanco);
 }
 
-
+/* Cambio mientras se presiona */
 .tarjeta__boton:active {
   background: var(--azul-medio);
 }
 
-
+/* Contorno al seleccionar con teclado */
 .tarjeta__boton:focus-visible {
   outline: 3px solid var(--celeste);
   outline-offset: 3px;
 }
 
-
-/* =========================================================
-   FICHA
-   ========================================================= */
-
+/* Ficha */
 .ficha {
   max-width: 520px;
   margin: var(--e-6) auto;
   padding: var(--e-5);
-
   border: 1px solid var(--celeste);
   border-top: 6px solid var(--azul);
-
   border-radius: 12px;
   background: var(--blanco);
 }
 
-
+/* Etiqueta de la ficha */
 .ficha__etiqueta {
   margin: 0;
   font-size: .75rem;
@@ -219,7 +184,7 @@ body {
   color: var(--azul-medio);
 }
 
-
+/* Título de la ficha */
 .ficha__titulo {
   margin: var(--e-2) 0 var(--e-5);
   font-size: 1.6rem;
@@ -227,7 +192,7 @@ body {
   color: var(--azul-oscuro);
 }
 
-
+/* Campo de la ficha */
 .ficha__campo {
   margin: var(--e-4) 0 var(--e-1);
   font-size: .72rem;
@@ -236,151 +201,119 @@ body {
   color: var(--azul);
 }
 
-
+/* Texto de la ficha */
 .ficha__texto {
   margin: 0;
   line-height: 1.65;
   color: var(--texto);
 }
 
-
-/* =========================================================
-   ETIQUETAS
-   ========================================================= */
-
+/* Listas con Flexbox */
 .ficha__tags,
 .lista {
   margin: var(--e-5) 0 0;
   padding: 0;
-
   display: flex;
   gap: var(--e-2);
-
   list-style: none;
 }
 
-
+/* Elementos de las listas */
 .ficha__tags li,
 .lista li {
   padding: var(--e-1) var(--e-3);
   border-radius: 999px;
-
   background: var(--azul-oscuro);
   color: var(--blanco);
-
   font-size: .8rem;
 }
 
-
-/* =========================================================
-   SECCIÓN DE IDEAS
-   ========================================================= */
-
+/* Fondo de la sección */
 #idea {
   background-image: url(./asset/img/ftfamilia.jpeg);
   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
   border-radius: 10px;
+  background-size: cover;
+  background-position: center;
 }
 
-
+/* Contenedor con Flexbox */
 .container {
   background-color: var(--azul-oscuro);
-
   max-width: 1000px;
   margin: 0 auto;
-
   display: flex;
   gap: 25px;
-
   flex-wrap: wrap;
-
   justify-content: center;
   padding: 10px;
 }
 
-
+/* Tarjetas de ideas */
 .ideas {
   background-color: var(--blanco);
-
   width: 360px;
   text-align: center;
-
   border: 3px solid var(--celeste);
-
   padding: 30px;
 }
 
-
+/* Imagen de las ideas */
 .ideas__imagen img {
   width: 200px;
   height: 200px;
   padding: 10px;
 }
 
-
+/* Título de las ideas */
 .ideas__titulo {
   font-size: medium;
   color: var(--azul-oscuro);
 }
 
-
+/* Párrafo de las ideas */
 .ideas__parrafo {
   font-size: medium;
   line-height: 1.55;
 }
 
-
+/* Enlace de las ideas */
 .ideas__enlace {
   display: inline-block;
   margin-top: 2rem;
   padding: .9rem 2rem;
-
   border-radius: 999px;
-
   background: var(--azul-oscuro);
   color: var(--celeste-claro);
-
   font-weight: 700;
   text-decoration: none;
   text-transform: uppercase;
 }
 
-
+/* Cambio del enlace al pasar el mouse */
 .ideas__enlace:hover {
   background: var(--celeste);
   color: var(--azul-oscuro);
 }
 
-
-/* =========================================================
-   TÍTULO PRINCIPAL
-   ========================================================= */
-
+/* Título principal */
 .titulo {
   text-align: center;
-
   font-size: 70px;
   font-weight: 900;
-
   font-family: Georgia, 'Times New Roman', Times, serif;
-
   color: var(--celeste-claro);
 }
 
-
-/* =========================================================
-   ENCABEZADO Y MENÚ
-   ========================================================= */
-
+/* Encabezado */
 .container-header {
   background: var(--azul-oscuro);
-
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 
-
+/* Logo del encabezado */
 .img-logo {
   width: 150px;
   height: 150px;
@@ -388,81 +321,65 @@ body {
   border-radius: 30px;
 }
 
-
+/* Navegación */
 .container-header nav {
   padding: 10px;
 }
 
-
+/* Lista de navegación */
 .container-header nav ul {
   list-style: none;
   display: flex;
   gap: 7px;
 }
 
-
+/* Enlaces del encabezado */
 .container-header a {
   text-decoration: none;
   text-transform: uppercase;
-
   color: var(--celeste-claro);
-
   font-weight: 800;
   font-size: 1.2rem;
-
-  transition: background-color 0.5s ease;
+  transition: background-color .5s ease;
 }
 
-
+/* Cambio de los enlaces al pasar el mouse */
 .container-header a:hover {
   background-color: var(--celeste);
   color: var(--azul-oscuro);
-
   padding: 5px;
   border-radius: 8px;
 }
 
-
- /* =========================================================
-   FOOTER
-   ========================================================= */
-
+/* Parte superior del footer */
 .footer-top {
   justify-content: space-between;
   display: flex;
 }
 
-
+/* Parte inferior del footer */
 .footer-bottom {
   font-family: 'Times New Roman', Times, serif;
-
   font-size: 20px;
   padding: 20px;
-
   border-top: 3px solid var(--celeste);
-
   gap: 20px;
-
   display: flex;
   justify-content: space-between;
 }
 
-
-/* Enlaces de la parte inferior */
+/* Enlaces inferiores */
 .footer-bottom a {
   color: var(--celeste-claro);
 }
 
-
-/* Fondo general del footer */
+/* Footer completo */
 .footer {
-  background-color: #3F5965;
+  background-color: var(--azul-footer);
   color: var(--blanco);
-
   margin: 0;
   padding: 14px;
 }
-
 
 /* Enlaces del footer */
 .footer a {
@@ -470,14 +387,12 @@ body {
   color: var(--celeste-claro);
 }
 
-
-/* Listas de las columnas del footer */
+/* Listas de las columnas */
 .footer-top-col ul {
   list-style: none;
   font-size: larger;
   padding-left: 0;
 }
-
 
 /* Títulos del footer */
 .h4 {
@@ -485,31 +400,26 @@ body {
   color: var(--celeste-claro);
 }
 
-
-/* Enlaces del footer */
+/* Enlaces legales */
 .footer-bottom-legal a {
   gap: 5px;
   font-size: 12px;
 }
 
-
+/* Lista legal */
 .footer-bottom-legal ul {
   list-style: none;
 }
 
-
-/* Botones del footer */
+/* Botón superior del footer */
 .footer-top-btn {
   background-color: var(--celeste);
   color: var(--azul-oscuro);
-
   padding: 8px;
   padding-bottom: 9px;
-
   display: block;
   text-align: center;
 }
-
 
 /* Enlaces de la lista */
 .lista a {
@@ -517,8 +427,7 @@ body {
   color: var(--blanco);
 }
 
-
-/* Enlaces de las columnas del footer */
+/* Enlaces de las columnas */
 .footer-top-col a {
   text-decoration: none;
   color: var(--celeste-claro);
