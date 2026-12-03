@@ -1,14 +1,8 @@
-/* =========================================================
-   VARIABLES
-   ========================================================= */
-
-
    /* =========================================================
    1 · LA PALETA DEL CURSO
    Se escribe UNA sola vez, acá arriba. Todo lo demás usa var().
    ========================================================= */
 
-/* Variables de colores y medidas */
 /* Variables de colores y medidas */
 :root {
   --gris: #9A9FA3;
@@ -57,6 +51,7 @@ body {
 }
 
 /* Centrado con Flexbox */
+/*organice los elementos*/
 .desp {
   display: flex;
   justify-content: center;
@@ -73,11 +68,14 @@ body {
   text-align: center;
   width: 100%;
   max-width: 420px;
+  /*alto y ancho del elemento*/
   box-sizing: border-box;
+  /*sombra*/
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
 }
 
 /* Logo de la tarjeta */
+/*defino an-al e img*/
 .tarjeta__logo {
   width: 72px;
   height: 72px;
@@ -95,6 +93,7 @@ body {
 }
 
 /* Nombre */
+/*modifique  tam-grosor-col-esp de los textos */
 .tarjeta__nombre {
   margin: .4rem 0 0;
   font-size: 2.2rem;
@@ -103,6 +102,7 @@ body {
 }
 
 /* Frase */
+/*----*/
 .tarjeta__frase {
   margin: 1rem 0 0;
   font-size: 1.25rem;
@@ -111,6 +111,7 @@ body {
 }
 
 /* Autor */
+/*----*/
 .tarjeta__autor {
   margin: 1.25rem 0 0;
   font-size: .82rem;
@@ -136,6 +137,7 @@ body {
 }
 
 /* Botón */
+/*hice el boton*/
 .tarjeta__boton {
   display: inline-block;
   margin-top: 2rem;
@@ -164,6 +166,7 @@ body {
   outline-offset: 3px;
 }
 
+
 /* Ficha */
 .ficha {
   max-width: 520px;
@@ -175,7 +178,7 @@ body {
   background: var(--blanco);
 }
 
-/* Etiqueta de la ficha */
+/* Etiqueta de la ficha-tex peq arr tit*/
 .ficha__etiqueta {
   margin: 0;
   font-size: .75rem;
@@ -193,6 +196,7 @@ body {
 }
 
 /* Campo de la ficha */
+/*sub*/
 .ficha__campo {
   margin: var(--e-4) 0 var(--e-1);
   font-size: .72rem;
@@ -214,6 +218,7 @@ body {
   margin: var(--e-5) 0 0;
   padding: 0;
   display: flex;
+  /*deja espacio entre los elementos*/
   gap: var(--e-2);
   list-style: none;
 }
@@ -228,7 +233,7 @@ body {
   font-size: .8rem;
 }
 
-/* Fondo de la sección */
+/* Fondo de la sección*/
 #idea {
   background-image: url(./asset/img/ftfamilia.jpeg);
   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
@@ -237,19 +242,21 @@ body {
   background-position: center;
 }
 
-/* Contenedor con Flexbox */
+/*contenedor de los cuadrados*/
 .container {
   background-color: var(--azul-oscuro);
   max-width: 1000px;
   margin: 0 auto;
   display: flex;
   gap: 25px;
+  /*para que pasen a otra fila*/
   flex-wrap: wrap;
   justify-content: center;
   padding: 10px;
 }
 
 /* Tarjetas de ideas */
+/*el estilo de los cuadros*/
 .ideas {
   background-color: var(--blanco);
   width: 360px;
@@ -258,7 +265,7 @@ body {
   padding: 30px;
 }
 
-/* Imagen de las ideas */
+/* Imagen de las ideas*/
 .ideas__imagen img {
   width: 200px;
   height: 200px;
@@ -278,6 +285,7 @@ body {
 }
 
 /* Enlace de las ideas */
+/*boton ver*/
 .ideas__enlace {
   display: inline-block;
   margin-top: 2rem;
@@ -406,7 +414,7 @@ body {
   font-size: 12px;
 }
 
-/* Lista legal */
+/*formato a los enlaces*/
 .footer-bottom-legal ul {
   list-style: none;
 }
